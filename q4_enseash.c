@@ -72,7 +72,7 @@ int is_exit_command(const char *command)
 void execute_command(const char *command)
 {
     int status; 
-    pid_t pid = fork(); 
+    pid_t pid = fork();
 
     if (pid==-1){
         perror("fork");
